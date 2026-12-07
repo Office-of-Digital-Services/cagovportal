@@ -43,7 +43,7 @@
     "postcss": "^8.5.12",
     "postcss-media-minmax": "^5.0.0",
     "postcss-nested": "^7.0.2",
-    "terser": "^5.45.0",
+    "terser": "^5.51.3",
     "turndown": "^7.2.5",
     "xml2js": "^0.6.2"
   }
