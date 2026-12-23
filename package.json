@@ -30,7 +30,7 @@
     "stylelint-use-nesting": "^5.1.1"
   },
   "dependencies": {
-    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-fetch": "^5.1.1",
     "@babel/core": "^7.28.6",
     "@cagovweb/state-template": "^6.6.0",
