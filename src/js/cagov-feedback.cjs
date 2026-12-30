@@ -170,4 +170,4 @@ const style = document.createElement("style");
 style.textContent = styles;
 document.querySelector("head").appendChild(style);
 
-export { CAGovFeedback };
+module.exports = { CAGovFeedback };

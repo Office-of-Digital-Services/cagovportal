@@ -669,7 +669,7 @@
     "ServiceName": "Community conflict mediation services",
     "ServiceType": "In Person|Online Service",
     "ServiceUrl": "https://calcivilrights.ca.gov/community-conflict-resolution-unit/",
-    "SortOrder": 4,
+    "SortOrder": 2,
     "Updated": "2026-06-25T17:34:17.8997397"
   },
   {
@@ -709,7 +709,7 @@
     "ServiceName": "Pay data reporting",
     "ServiceType": "Online Service",
     "ServiceUrl": "https://calcivilrights.ca.gov/paydatareporting/",
-    "SortOrder": 3,
+    "SortOrder": 4,
     "Updated": "2026-06-25T17:34:00.7745204"
   },
   {
@@ -729,7 +729,7 @@
     "ServiceName": "Sexual Harassment Prevention Training",
     "ServiceType": "Online Service",
     "ServiceUrl": "https://calcivilrights.ca.gov/shpt/",
-    "SortOrder": 2,
+    "SortOrder": 3,
     "Updated": "2026-05-28T15:54:19.7327376"
   },
   {
